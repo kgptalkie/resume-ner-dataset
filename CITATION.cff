@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Resume NER: 550 resume PDFs with labelled entities"
+authors:
+  - name: "KGP Talkie"
+version: "1.0.0"
+date-released: "2026-12-30"
+license: CC-BY-4.0
+url: "https://huggingface.co/datasets/kgptalkie/resume-ner"
+repository-code: "https://github.com/kgptalkie/resume-ner-dataset"
+keywords:
+  - resume parsing
+  - named entity recognition
+  - token classification
+  - pdf
